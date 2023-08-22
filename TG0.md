@@ -1,5 +1,3 @@
-# TG0
-
 1. O problema ou oportunidade percebida
   
 > **Sobrecarga de requerimento de serviços experienciada por clínicas veterinárias, e na falta de praticidade no agendamento de consultas e comunicação dos donos de animais com ditas clinicas, este projeto foi idealizado na intenção de facilitar a interação entre ambas as partes.**
