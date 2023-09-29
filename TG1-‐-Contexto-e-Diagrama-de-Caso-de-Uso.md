@@ -1,4 +1,5 @@
 ## Diagrama de Caso de Uso
 
 
-![UseCaseDiagram1](https://github.com/joaoSimionatoNeto/Atividade-DS1/assets/132100510/918ccf65-c966-42ef-845e-6f2f11143ce6)
+
+![UseCaseDiagram atualizado](https://github.com/joaoSimionatoNeto/Atividade-DS1/assets/132100510/100affb1-5eee-490f-9911-1aebc3c983f9)
